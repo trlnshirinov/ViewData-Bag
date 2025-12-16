@@ -1,0 +1,16 @@
+﻿@using ViewDataBag.Models
+@{
+    ViewData["Title"] = "Products";
+    var products = ViewData["Products"] as List<ProductName>;
+}
+
+<h2>Mehsullar</h2>
+
+<ul>
+    @foreach (var item in products)
+    {
+        <li>@item.ProductNames</li>
+    }
+</ul>
+
+<a href="/Home/Task2">Task 2</a>
